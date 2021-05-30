@@ -5,8 +5,8 @@ In this repo, as new features are added, individuals will be required to fill in
 
 ### Goals, Ideas, and Questions to be Answered
 
-1. Is there a way to link MD file from documentation repo to the source code directory and populate each directory with the associated documentation for those components.
-2. Can I create a MD template for others to allow others to quickly and efficiently add new documentation for a feature.
+1. Is there a way to link MD file from documentation repo to the source code directory and populate each directory with the associated documentation for those components?
+2. Can I create a MD template for others to allow others to quickly and efficiently add new documentation for a feature?
 3. What should the review process on documentation look like?
 4. Can we enforce checks that confirm if the engineer has added/updated documentation via GitHub UI?
-5. Is there a way we can reuse template variables for definitions in MD files. E.g. when writing documentation about Abandoned Calls Widget, one can easily just add in the definition {{ abandonedCalls }}. This will help for maintainability and consistency acroos the documentation if we have definitions in ONE common source location.
+5. Is there a way we can reuse template variables for definitions in MD files. E.g. when writing documentation about Abandoned Calls Widget, one can easily just add in the definition {{ abandonedCalls }}. This will help for maintainability and consistency across the documentation if we have definitions in ONE common source location?
