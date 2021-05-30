@@ -4,7 +4,7 @@
 -    Any Glossary terms used should reference their definition in the [Metrics Glossary](https://github.com/nelldialpad/DocumentationDemo/wiki/Metrics-Glossary).
 -    Be sure to add any new definitions to the glossary and add a link for that metric.
 
-### Name of Component/Feature
+### Name of Component or Feature
 1. Location   
 
 2. Display Rules   
