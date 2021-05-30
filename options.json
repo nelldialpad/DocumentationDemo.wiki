@@ -6,11 +6,10 @@
   },
   "rules": {
     "exclude": [
-      "Home.md",
       "Template.md"
     ],
     "order": [
-      "Documentation-Project.md",
+      "Home.md",
       "Analytics-Documentation-Project.md",
       "Single-Call-Center-Dashboard.md",
       "Single-Call-Center-Dashboard:-Abandon-Rate.md",

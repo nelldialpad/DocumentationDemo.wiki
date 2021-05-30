@@ -1,6 +1,6 @@
 ![Logo](https://github.com/nelldialpad/DocumentationDemo/blob/main/dialpadlogo.png)
 
-  * [Documentation Project](./Documentation-Project)
+  * [Home](./Home)
   * [Analytics Documentation Project](./Analytics-Documentation-Project)
   * [Single Call Center Dashboard](./Single-Call-Center-Dashboard)
     * [Abandon Rate](./Single-Call-Center-Dashboard%3A-Abandon-Rate)
