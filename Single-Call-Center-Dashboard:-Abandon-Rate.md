@@ -1,1 +1,1 @@
-# Abandoned Rate Widget
+# Abandon Rate Widget
