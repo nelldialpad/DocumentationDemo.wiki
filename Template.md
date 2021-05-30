@@ -1,9 +1,10 @@
 # <New Feature Name>
-_Fill in the relavent sections below_.   
--    _Make sure you add links to your code where appropriate._
--    _Any Glossary terms used should reference their definition in the_ [_Metrics Glossary_](https://github.com/nelldialpad/DocumentationDemo/wiki/Metrics-Glossary).
--    _Be sure to add any new definitions to the glossary and add a link for that metric._
- 
+### Fill in the relevant sections below   
+-    Make sure you add links to your code where appropriate.
+-    Any Glossary terms used should reference their definition in the [Metrics Glossary](https://github.com/nelldialpad/DocumentationDemo/wiki/Metrics-Glossary).
+-    Be sure to add any new definitions to the glossary and add a link for that metric.
+
+### Name of Component/Feature
 1. Location   
 
 2. Display Rules   
