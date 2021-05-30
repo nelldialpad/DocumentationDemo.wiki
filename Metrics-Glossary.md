@@ -16,7 +16,8 @@
 16. Dispositions
 17. External Call
 18. Forwarded
-19. IVR Menu Usage20. Internal Call
+19. IVR Menu Usage
+20. Internal Call
 21. Keywords
 22. Live Calls
 23. Missed
