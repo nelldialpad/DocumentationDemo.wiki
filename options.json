@@ -5,9 +5,10 @@
     "category-1": "![Logo](https://github.com/nelldialpad/DocumentationDemo/blob/main/dialpadlogo.png)\n\n{{{subitems}}}\n"
   },
   "rules": {
-    "exclude": [],
+    "exclude": [
+      "Home.md"
+    ],
     "order": [
-      "Home.md",
       "Documentation-Project.md",
       "Analytics-Documentation-Project.md",
       "Single-Call-Center-Dashboard.md",
