@@ -1,8 +1,9 @@
 Analytics Documentation Demo
 ============================
-
-For each component in Analytics, I want to create a Markdown file for documentation we can store on git in FS repo.
-My idea is that we will have a repo for all our UV project documentation. In this repo, as new features are added, individuals will be required to fill in a MD template with the associated information regarding their project and update any associated dependencies in the other documentation files.
+## Purpose
+For each component in Analytics, I want to create a Markdown file for documentation we can store on git in FS repo.\
+My idea is that we will have a repo for all our UV project documentation.\
+In this repo, as new features are added, individuals will be required to fill in a MD template with the associated information regarding their project and update any associated dependencies in the other documentation files.
 
 **Goals, Ideas, and Questions to be Answered:**
 
