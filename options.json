@@ -6,7 +6,8 @@
   },
   "rules": {
     "exclude": [
-      "Home.md"
+      "Home.md",
+      "Template.md"
     ],
     "order": [
       "Documentation-Project.md",
