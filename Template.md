@@ -1,8 +1,8 @@
 # <New Feature Name>
 _Fill in the relavent sections below_.   
--    Make sure you add links to your code where appropraite.
--    Any Glossary terms used should reference their definition in the [Metrics Glossary](https://github.com/nelldialpad/DocumentationDemo/wiki/Metrics-Glossary).
--    Be sure to add any new definitions to the glossary and add a link for that metric.
+-    _Make sure you add links to your code where appropriate._
+-    _Any Glossary terms used should reference their definition in the_ [_Metrics Glossary_](https://github.com/nelldialpad/DocumentationDemo/wiki/Metrics-Glossary).
+-    _Be sure to add any new definitions to the glossary and add a link for that metric._
  
 1. Location   
 
