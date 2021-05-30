@@ -1,34 +1,33 @@
-1. Abandoned
-2. Short-Abandoned
-3. Forwarded
-4. Missed
-5. Cancelled
-6. Placed
-7. Service Level
-8. Average Call Duration
-9. Internal Call
-10. External Call
-11. Answered Call
-12. Total Calls
-13. Voicemails
-14. Device Usage
-15. Connected Calls
-16. Total Minutes
-17. Agent Status
-18. Live Calls
-19. Speed to Answer
-20. Abandon Rate
-21. Agents:Callers Ratio
-22. Completed Calls
-23. Callbacks Requested
-24. Callbacks Completed
-25. Alerts
+1. Abandon Rate
+2. Abandoned
+3. Agent Status
+4. Agents:Callers Ratio
+5. Alerts
+6. Answered Call
+7. Average Call Duration
+8. CSAT
+9. Callbacks Completed
+10. Callbacks Requested
+11. Cancelled
+12. Completed Calls
+13. Concurrent Calls
+14. Connected Calls
+15. Device Usage
+16. Dispositions
+17. External Call
+18. Forwarded
+19. IVR Menu Usage20. Internal Call
+21. Keywords
+22. Live Calls
+23. Missed
+24. Moments
+25. Placed
 26. Recommendations
-27. Moments
-28. Keywords
-29. Texts
-30. Concurrent Calls
-31. Dispositions
-32. Time in System
-33. CSAT
-34. IVR Menu Usage
+27. Service Level
+28. Short-Abandoned
+29. Speed to Answer
+30. Texts
+31. Time in System
+32. Total Calls
+33. Total Minutes
+34. Voicemails
